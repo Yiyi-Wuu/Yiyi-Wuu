@@ -8,7 +8,7 @@
 
 ### ✅ Past projects
 - **[RAG System](https://github.com/Yiyi-Wuu/Retrieval-Augmented-Generation-RAG-system):** RAG pipeline built from scratch over 10,000 documents with FAISS and BGE embeddings, with 10x faster vector search via IVFFlat indexing
-- **[Zulip File-Content Search](https://github.com/Yiyi-Wuu/zulip-file-content-search):** full-stack search over PDF, DOCX and image attachments using OCR and Postgres full-text indexing
+- **[Zulip File-Content Search](https://github.com/Yiyi-Wuu/zulip-file-content-search):** full-stack search file content search bar for text and image files
 - **[Ecosystem Simulation](https://github.com/Yiyi-Wuu/Ecosystem-Simulation):** 3D Unity ecosystem with procedurally generated terrain, animals and plants, plus simulated mating and predator-prey behavior
 
 ### 🎶 Outside of code
